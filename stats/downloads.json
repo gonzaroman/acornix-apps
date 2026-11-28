@@ -863,7 +863,7 @@
     "should-i-buy-it": {
       "asset": 691576817,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "size-converter": {
       "asset": 691576550,
@@ -8020,7 +8020,7 @@
       "scoreboard": 0,
       "shapes-and-colors": 0,
       "shopping-list": 0,
-      "should-i-buy-it": 1,
+      "should-i-buy-it": 2,
       "size-converter": 0,
       "sketchbook": 0,
       "sky-hopper": 9,
