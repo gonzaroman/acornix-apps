@@ -598,7 +598,7 @@
     "music-mode": {
       "asset": 710090925,
       "base": 0,
-      "count": 2
+      "count": 3
     },
     "neon-drift-3d": {
       "asset": 689103848,
@@ -943,7 +943,7 @@
     "star-finder-ar": {
       "asset": 690496600,
       "base": 0,
-      "count": 5
+      "count": 6
     },
     "stock-counter": {
       "asset": 689236298,
@@ -8435,7 +8435,7 @@
       "minesweeper": 2,
       "mood-journal": 1,
       "morse-code": 1,
-      "music-mode": 2,
+      "music-mode": 3,
       "neon-drift-3d": 9,
       "neon-drone-race": 6,
       "neon-kaleidoscope": 6,
@@ -8504,7 +8504,7 @@
       "split-bill": 1,
       "stack-tower-3d": 5,
       "star-defender": 7,
-      "star-finder-ar": 5,
+      "star-finder-ar": 6,
       "stock-counter": 1,
       "stop-motion": 2,
       "subscriptions": 1,
