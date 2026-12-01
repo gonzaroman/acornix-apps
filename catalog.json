@@ -144,7 +144,7 @@
       "size": 26385,
       "sha256": "96dea76a366e1c0589a6cc3c7c9a891c2164169e0443607ab7ad1fdaf12bc141",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "driving-mode",
@@ -651,7 +651,7 @@
       "size": 24259,
       "sha256": "9da2fddb89bdb1118c9d8be70be3f8f1b6321f002fef4ca2f45d1976e518349b",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "star-finder-ar",
@@ -789,7 +789,7 @@
       "size": 10807,
       "sha256": "62cb39daefdef0bc10627c9b53a6a9220442b6ccd5663dfb5e6d83ca9dc7eb8b",
       "downloads": 3,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "trip-budget",
@@ -1547,7 +1547,7 @@
       "size": 13137,
       "sha256": "18c7639096350f4a33fb8a00dec6488908122c639a3b86d10dba496d81181cda",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "label-reader",
@@ -1576,7 +1576,7 @@
       "size": 31244,
       "sha256": "4be5b45375814b388c52b3653f37893ad926ccb7739be69a0b86124e9f5eb55e",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "kitchen-timers",
@@ -1976,7 +1976,7 @@
       "size": 13328,
       "sha256": "e97bb51a6dc184ba37e53949c5846b70b42a03a353d1a8e5ddd967c62293714d",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "count-and-tap",
@@ -2516,7 +2516,7 @@
       "size": 15682,
       "sha256": "53c87b03a1d99cb1c5b9a84b6bb2b96a6d2a7f3779e24dd075d04543135d6d55",
       "downloads": 9,
-      "trending": 4
+      "trending": 3
     },
     {
       "id": "guitar-chords",
@@ -2542,7 +2542,7 @@
       "size": 12097,
       "sha256": "0c4fc3869954a96cc5fa0f86a953fa49e89854c454f9162fd7fc3a7501045a4e",
       "downloads": 2,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "first-aid",
@@ -2948,7 +2948,7 @@
       "size": 10634,
       "sha256": "e562877b8c9b5209bd27449f26c5e6b6a8dabeba150e47d47758dea4eec28572",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "truth-or-dare",
@@ -4567,7 +4567,7 @@
       "size": 10613,
       "sha256": "2b27bf5f7cd2fefd118058db69e37b0f8515c2962ef810e50f3c11e04cb7d575",
       "downloads": 7,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "meme-maker",
@@ -5310,7 +5310,7 @@
       "size": 11121,
       "sha256": "9a83096cc2149f484d0aef5ec51949035f98da866279bfdcf214f476e08e3387",
       "downloads": 4,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "debt-payoff",
@@ -5842,7 +5842,7 @@
       "size": 7279,
       "sha256": "8856c2e3704fb9d73c507c1bb54616f7c2f7517b96e9163ca3f5ca1022467ba9",
       "downloads": 9,
-      "trending": 3
+      "trending": 2
     },
     {
       "id": "ambient-sounds",
@@ -6082,7 +6082,7 @@
       "size": 26946,
       "sha256": "c1a050895a9537a20646aa8be94e5395e1899603174f0cffa3a122e6659cb5f8",
       "downloads": 6,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "neon-drone-race",
