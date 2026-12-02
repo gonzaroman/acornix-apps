@@ -27,8 +27,8 @@
       ],
       "size": 25296,
       "sha256": "b111118cdca61c4fd2f001c22bec276233f1093bf965520b22a802441f684461",
-      "downloads": 2,
-      "trending": 1
+      "downloads": 3,
+      "trending": 2
     },
     {
       "id": "synthwave-lights",
@@ -114,8 +114,8 @@
       ],
       "size": 24275,
       "sha256": "6f5a8c504ec1d38a79922c21c8486888d27dcdb76efa8905cf4cc352db849d82",
-      "downloads": 2,
-      "trending": 1
+      "downloads": 4,
+      "trending": 2
     },
     {
       "id": "live-markets",
@@ -567,7 +567,7 @@
       "size": 60561,
       "sha256": "25e36cd3f56729b2112db7542143407741cadb391b11e3508c83de4d5c5339d4",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "voice-countdown",
@@ -2488,7 +2488,7 @@
       "size": 11177,
       "sha256": "ff2c45fb1f28b8d270782ac0dbc134af14565c45d17b0429ecdf8597b8550c1e",
       "downloads": 8,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "neon-drift-3d",
