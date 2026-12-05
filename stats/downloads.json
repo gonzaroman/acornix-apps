@@ -28,7 +28,7 @@
     "avatar-maker": {
       "asset": 690472594,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "baby-piano": {
       "asset": 691575995,
@@ -98,7 +98,7 @@
     "bubble-level": {
       "asset": 689141729,
       "base": 0,
-      "count": 6
+      "count": 7
     },
     "bubble-pop": {
       "asset": 691576072,
@@ -143,7 +143,7 @@
     "castle-siege-3d": {
       "asset": 689103921,
       "base": 0,
-      "count": 12
+      "count": 13
     },
     "charades": {
       "asset": 689038539,
@@ -343,7 +343,7 @@
     "focus-timer": {
       "asset": 689166657,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "fortune-cookie": {
       "asset": 689038621,
@@ -373,7 +373,7 @@
     "generative-art": {
       "asset": 690472696,
       "base": 0,
-      "count": 13
+      "count": 14
     },
     "gift-ideas": {
       "asset": 690544318,
@@ -433,7 +433,7 @@
     "hoop-shot-3d": {
       "asset": 689103893,
       "base": 0,
-      "count": 13
+      "count": 14
     },
     "im-home": {
       "asset": 710090836,
@@ -453,7 +453,7 @@
     "kalimba": {
       "asset": 689917563,
       "base": 0,
-      "count": 2
+      "count": 3
     },
     "kanban": {
       "asset": 689166735,
@@ -603,7 +603,7 @@
     "neon-drift-3d": {
       "asset": 689103848,
       "base": 0,
-      "count": 10
+      "count": 11
     },
     "neon-drone-race": {
       "asset": 688546887,
@@ -713,7 +713,7 @@
     "piano": {
       "asset": 688546992,
       "base": 0,
-      "count": 6
+      "count": 7
     },
     "pill-tracker": {
       "asset": 689415752,
@@ -728,7 +728,7 @@
     "pixel-art": {
       "asset": 690472058,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "pixel-city": {
       "asset": 688547017,
@@ -738,7 +738,7 @@
     "pixel-photo": {
       "asset": 690386656,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "pizza-dough": {
       "asset": 690594520,
@@ -803,7 +803,7 @@
     "reef-aquarium": {
       "asset": 688547079,
       "base": 0,
-      "count": 9
+      "count": 10
     },
     "returns-tracker": {
       "asset": 691576783,
@@ -903,7 +903,7 @@
     "solar-system": {
       "asset": 689343994,
       "base": 0,
-      "count": 6
+      "count": 7
     },
     "solitaire": {
       "asset": 688999041,
@@ -978,7 +978,7 @@
     "synth-pad": {
       "asset": 689917533,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "synthwave-lights": {
       "asset": 710091030,
@@ -9266,7 +9266,7 @@
       "air-quality": 2,
       "ambient-sounds": 3,
       "ar-space": 6,
-      "avatar-maker": 1,
+      "avatar-maker": 2,
       "baby-piano": 0,
       "battery-check": 1,
       "battery-info": 10,
@@ -9280,7 +9280,7 @@
       "break-even": 1,
       "breathing": 1,
       "brick-breaker": 15,
-      "bubble-level": 6,
+      "bubble-level": 7,
       "bubble-pop": 1,
       "bucket-list": 0,
       "business-card": 3,
@@ -9289,7 +9289,7 @@
       "caption-writer": 0,
       "car-mode": 1,
       "castle-defense": 2,
-      "castle-siege-3d": 12,
+      "castle-siege-3d": 13,
       "charades": 3,
       "chore-wheel": 1,
       "cinema-mode": 1,
@@ -9329,13 +9329,13 @@
       "first-aid": 1,
       "flag-quiz": 0,
       "flashcards": 1,
-      "focus-timer": 1,
+      "focus-timer": 2,
       "fortune-cookie": 1,
       "freelance-rate": 1,
       "fridge-chef": 1,
       "fruit-slice": 0,
       "fuel-cost": 0,
-      "generative-art": 13,
+      "generative-art": 14,
       "gift-ideas": 0,
       "goals": 2,
       "golf-scorecard": 0,
@@ -9347,11 +9347,11 @@
       "habit-streaks": 3,
       "hiit-timer": 1,
       "homework-helper-ai": 0,
-      "hoop-shot-3d": 13,
+      "hoop-shot-3d": 14,
       "im-home": 0,
       "invoice-maker": 2,
       "itinerary": 0,
-      "kalimba": 2,
+      "kalimba": 3,
       "kanban": 1,
       "kids-paint": 1,
       "kitchen-converter": 0,
@@ -9381,7 +9381,7 @@
       "mood-journal": 1,
       "morse-code": 1,
       "music-mode": 4,
-      "neon-drift-3d": 10,
+      "neon-drift-3d": 11,
       "neon-drone-race": 6,
       "neon-kaleidoscope": 6,
       "neon-snake": 8,
@@ -9403,12 +9403,12 @@
       "photo-filters": 0,
       "photo-palette": 0,
       "phrasebook": 0,
-      "piano": 6,
+      "piano": 7,
       "pill-tracker": 1,
       "pitch-writer-ai": 1,
-      "pixel-art": 1,
+      "pixel-art": 2,
       "pixel-city": 1,
-      "pixel-photo": 1,
+      "pixel-photo": 2,
       "pizza-dough": 0,
       "plant-care": 0,
       "plate-check-ai": 1,
@@ -9421,7 +9421,7 @@
       "random-picker": 2,
       "receipt-scanner-ai": 4,
       "recipe-box": 0,
-      "reef-aquarium": 9,
+      "reef-aquarium": 10,
       "returns-tracker": 0,
       "road-trip-games": 0,
       "roman-numerals": 0,
@@ -9441,7 +9441,7 @@
       "slide-puzzle": 0,
       "snap-ideas-ai": 6,
       "snap-translate-ai": 1,
-      "solar-system": 6,
+      "solar-system": 7,
       "solitaire": 1,
       "sos-location": 1,
       "spelling-bee": 0,
@@ -9456,7 +9456,7 @@
       "sudoku": 2,
       "sun-and-moon": 2,
       "symbols": 0,
-      "synth-pad": 1,
+      "synth-pad": 2,
       "synthwave-lights": 1,
       "tactics-board": 0,
       "task-breaker-ai": 2,
