@@ -628,7 +628,7 @@
     "night-mode": {
       "asset": 710090959,
       "base": 0,
-      "count": 4
+      "count": 5
     },
     "noise-meter": {
       "asset": 689141839,
@@ -9409,7 +9409,7 @@
       "neon-kaleidoscope": 6,
       "neon-snake": 8,
       "net-worth": 1,
-      "night-mode": 4,
+      "night-mode": 5,
       "noise-meter": 7,
       "notes": 6,
       "number-bases": 0,
