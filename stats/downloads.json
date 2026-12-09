@@ -603,7 +603,7 @@
     "neon-drift-3d": {
       "asset": 689103848,
       "base": 0,
-      "count": 11
+      "count": 12
     },
     "neon-drone-race": {
       "asset": 688546887,
@@ -9473,7 +9473,7 @@
       "mood-journal": 1,
       "morse-code": 1,
       "music-mode": 4,
-      "neon-drift-3d": 11,
+      "neon-drift-3d": 12,
       "neon-drone-race": 6,
       "neon-kaleidoscope": 6,
       "neon-snake": 8,
