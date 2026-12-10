@@ -1814,7 +1814,7 @@
       "size": 8804,
       "sha256": "1c2ca09d5f966db98d45b7cda7ce7d9ac29e7dc5dc5f6ba840f3d4233548f01d",
       "downloads": 14,
-      "trending": 4
+      "trending": 3
     },
     {
       "id": "fuel-cost",
@@ -2516,7 +2516,7 @@
       "size": 15682,
       "sha256": "53c87b03a1d99cb1c5b9a84b6bb2b96a6d2a7f3779e24dd075d04543135d6d55",
       "downloads": 12,
-      "trending": 3
+      "trending": 2
     },
     {
       "id": "guitar-chords",
@@ -2595,7 +2595,7 @@
       ],
       "size": 24794,
       "sha256": "4c68742efd44c2463e216f8b66c593d98f4cf1df3b0eaf11b30d95bbda95aa92",
-      "downloads": 13,
+      "downloads": 14,
       "trending": 3
     },
     {
@@ -4724,8 +4724,8 @@
       ],
       "size": 5866,
       "sha256": "ecedbe79ef1196979347618f786a8ede871de20f32cdd91fb03cf9ff59e6d5c4",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "loan-calculator",
@@ -5709,8 +5709,8 @@
       ],
       "size": 5552,
       "sha256": "fccafd8ef148ab2dee559d1fbb59dfaa03f3f464a635c54f887405056c007e4e",
-      "downloads": 7,
-      "trending": 1
+      "downloads": 8,
+      "trending": 2
     },
     {
       "id": "brick-breaker",
