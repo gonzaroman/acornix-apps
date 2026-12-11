@@ -913,7 +913,7 @@
     "sos-location": {
       "asset": 710091001,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "spelling-bee": {
       "asset": 689344039,
@@ -9535,7 +9535,7 @@
       "snap-translate-ai": 1,
       "solar-system": 8,
       "solitaire": 1,
-      "sos-location": 1,
+      "sos-location": 2,
       "spelling-bee": 0,
       "spirograph": 2,
       "split-bill": 1,
