@@ -27,8 +27,8 @@
       ],
       "size": 25296,
       "sha256": "b111118cdca61c4fd2f001c22bec276233f1093bf965520b22a802441f684461",
-      "downloads": 3,
-      "trending": 0
+      "downloads": 4,
+      "trending": 1
     },
     {
       "id": "synthwave-lights",
@@ -289,7 +289,7 @@
       "size": 24323,
       "sha256": "080428f30dece3f971622dbec2cd4591b4ca204ff6ee38d02012a0562868384a",
       "downloads": 4,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "merge-drop",
@@ -1813,8 +1813,8 @@
       ],
       "size": 8804,
       "sha256": "1c2ca09d5f966db98d45b7cda7ce7d9ac29e7dc5dc5f6ba840f3d4233548f01d",
-      "downloads": 14,
-      "trending": 3
+      "downloads": 15,
+      "trending": 2
     },
     {
       "id": "fuel-cost",
@@ -2379,7 +2379,7 @@
       "size": 17025,
       "sha256": "3ca33ca5e1ad4f2672ae48c9e4e7525a2493547649aed8d00b3ef37a576a2af5",
       "downloads": 6,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "stack-tower-3d",
@@ -2432,8 +2432,8 @@
       ],
       "size": 12191,
       "sha256": "ebc64668cf4f3dc02ed3e3ccd3d0e2f86ca7c29795a83c7b16e83df83bb7f955",
-      "downloads": 7,
-      "trending": 1
+      "downloads": 8,
+      "trending": 2
     },
     {
       "id": "plate-check-ai",
@@ -2596,7 +2596,7 @@
       "size": 24794,
       "sha256": "4c68742efd44c2463e216f8b66c593d98f4cf1df3b0eaf11b30d95bbda95aa92",
       "downloads": 14,
-      "trending": 3
+      "trending": 2
     },
     {
       "id": "breathing",
@@ -2838,7 +2838,7 @@
       "size": 35586,
       "sha256": "4fdd87b5c829801775367384fd34a5eff410e9f6e1c048e05574132de175b995",
       "downloads": 7,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "water-tracker",
@@ -3081,8 +3081,8 @@
       ],
       "size": 5665,
       "sha256": "34bbda2a76882b081f51ffacbc34ae2c81ce3519e07a8cd489fe8261b3de13ec",
-      "downloads": 5,
-      "trending": 0
+      "downloads": 6,
+      "trending": 1
     },
     {
       "id": "tone-matrix",
@@ -3560,7 +3560,7 @@
       "size": 14360,
       "sha256": "f10d1cbb14ef5334b87dd09240c204546a8b50d5b786007f2d2894e158245c43",
       "downloads": 8,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "split-bill",
@@ -4158,7 +4158,7 @@
       ],
       "size": 7733,
       "sha256": "848dbb5c4f43c463f66fa1c64fd3ec349e6c9cfda1890f3afca4cf9b3f93ed64",
-      "downloads": 2,
+      "downloads": 3,
       "trending": 2
     },
     {
@@ -4329,7 +4329,7 @@
       "size": 8426,
       "sha256": "9c15fcfb660edd264d6160342a2f266cae4ca980cfab2ce53e9322da86e610c0",
       "downloads": 4,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "pace-calculator",
@@ -4409,7 +4409,7 @@
       "size": 6777,
       "sha256": "57168949a21c183895ab4ff1dfd8930a28e71f9b549834625e7a0cc53c5b132b",
       "downloads": 7,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "net-worth",
@@ -4724,8 +4724,8 @@
       ],
       "size": 5866,
       "sha256": "ecedbe79ef1196979347618f786a8ede871de20f32cdd91fb03cf9ff59e6d5c4",
-      "downloads": 2,
-      "trending": 1
+      "downloads": 3,
+      "trending": 2
     },
     {
       "id": "loan-calculator",
@@ -4883,7 +4883,7 @@
       "size": 15978,
       "sha256": "d6a9df0386f111d3de07c04615c2e3873946d7f547e3a7372441a2a267f29cea",
       "downloads": 14,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "homework-helper-ai",
@@ -5684,7 +5684,7 @@
       "size": 8435,
       "sha256": "7558b2db6ec329151fbdc713dd82a0af555609d8c0ca39999ec6c6349769bf0b",
       "downloads": 3,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "bubble-level",
@@ -5736,7 +5736,7 @@
       "size": 12704,
       "sha256": "decec9c9fe5df459fecff424309e3b3b439e51113852ebb454bee45db059065a",
       "downloads": 15,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "break-even",
@@ -5842,7 +5842,7 @@
       "size": 7279,
       "sha256": "8856c2e3704fb9d73c507c1bb54616f7c2f7517b96e9163ca3f5ca1022467ba9",
       "downloads": 10,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "ambient-sounds",
@@ -5867,8 +5867,8 @@
       ],
       "size": 10406,
       "sha256": "c11939eb7dcb61b6069268a85cac6051410e22abadf3ba9ccfda8213f5ac8e42",
-      "downloads": 3,
-      "trending": 0
+      "downloads": 4,
+      "trending": 1
     },
     {
       "id": "air-quality",
@@ -5978,7 +5978,7 @@
       "size": 39085,
       "sha256": "0937f19cd4edf57ea23c70a0782ec698cccf3fcb8d13b4881463ec6b48ebe040",
       "downloads": 11,
-      "trending": 4
+      "trending": 3
     },
     {
       "id": "pocket-coach",
