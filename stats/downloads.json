@@ -18,7 +18,7 @@
     "ambient-sounds": {
       "asset": 689917783,
       "base": 0,
-      "count": 4
+      "count": 5
     },
     "ar-space": {
       "asset": 690496690,
@@ -268,7 +268,7 @@
     "drawing-stories": {
       "asset": 691575896,
       "base": 0,
-      "count": 4
+      "count": 5
     },
     "drink-water": {
       "asset": 710090715,
@@ -9356,7 +9356,7 @@
       "abc-animals": 1,
       "affirmations": 1,
       "air-quality": 2,
-      "ambient-sounds": 4,
+      "ambient-sounds": 5,
       "ar-space": 6,
       "avatar-maker": 2,
       "baby-piano": 0,
@@ -9406,7 +9406,7 @@
       "desk-stretches": 0,
       "discount-calculator": 0,
       "dragon-quest-ai": 2,
-      "drawing-stories": 4,
+      "drawing-stories": 5,
       "drink-water": 1,
       "drinks": 0,
       "driving-mode": 0,
