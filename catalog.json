@@ -288,8 +288,8 @@
       ],
       "size": 24323,
       "sha256": "080428f30dece3f971622dbec2cd4591b4ca204ff6ee38d02012a0562868384a",
-      "downloads": 4,
-      "trending": 0
+      "downloads": 5,
+      "trending": 1
     },
     {
       "id": "merge-drop",
@@ -650,8 +650,8 @@
       ],
       "size": 24259,
       "sha256": "9da2fddb89bdb1118c9d8be70be3f8f1b6321f002fef4ca2f45d1976e518349b",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "star-finder-ar",
@@ -708,8 +708,8 @@
       ],
       "size": 21038,
       "sha256": "4891097900b0776e5d9678f867d036ceada067409b68ce79b41144cc6eb6b7b6",
-      "downloads": 6,
-      "trending": 0
+      "downloads": 7,
+      "trending": 1
     },
     {
       "id": "wish-list",
@@ -868,8 +868,8 @@
       ],
       "size": 21858,
       "sha256": "fc8f551d86f53b3ebfb0812ba36b5fd55c4927090a158a52ff1d56f285db368e",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "spirograph",
@@ -1133,8 +1133,8 @@
       ],
       "size": 19190,
       "sha256": "d52e7d26a35b04d1b8cf77abe1ee5bdbee6a9edd05fac4de0e592c67d2d5198f",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "price-tracker",
@@ -1546,8 +1546,8 @@
       ],
       "size": 13137,
       "sha256": "18c7639096350f4a33fb8a00dec6488908122c639a3b86d10dba496d81181cda",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "label-reader",
@@ -1575,8 +1575,8 @@
       ],
       "size": 31244,
       "sha256": "4be5b45375814b388c52b3653f37893ad926ccb7739be69a0b86124e9f5eb55e",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "kitchen-timers",
@@ -1655,8 +1655,8 @@
       ],
       "size": 17643,
       "sha256": "307c60ff80cadaa01f5237444d7f99acb4d1005b74f30077cc247615d9ad63fd",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "itinerary",
@@ -1813,8 +1813,8 @@
       ],
       "size": 8804,
       "sha256": "1c2ca09d5f966db98d45b7cda7ce7d9ac29e7dc5dc5f6ba840f3d4233548f01d",
-      "downloads": 15,
-      "trending": 1
+      "downloads": 16,
+      "trending": 2
     },
     {
       "id": "fuel-cost",
@@ -1949,8 +1949,8 @@
       ],
       "size": 19385,
       "sha256": "973c4858d9a35d739e3f2fa9a68dbbb921e569a15065a71d93c99d2bc92ad511",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "countries-visited",
@@ -1975,8 +1975,8 @@
       ],
       "size": 13328,
       "sha256": "e97bb51a6dc184ba37e53949c5846b70b42a03a353d1a8e5ddd967c62293714d",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "count-and-tap",
@@ -2053,8 +2053,8 @@
       ],
       "size": 24429,
       "sha256": "1a0604865ef658a2bf0834556ed13666e781ef9764a501c42767cc362ec93cfb",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "coffee-ratio",
@@ -2239,8 +2239,8 @@
       ],
       "size": 22412,
       "sha256": "7aaca2111c57e952cbc2b09fca4bd3c3043d3b67220de6e13a2b69646a2b4231",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "avatar-maker",
@@ -2265,8 +2265,8 @@
       ],
       "size": 12812,
       "sha256": "4b5fac47d671d6384f45ab54d7ad152b32c1fcaad5c783b7c176ba4751ce3bcb",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "affirmations",
@@ -2432,8 +2432,8 @@
       ],
       "size": 12191,
       "sha256": "ebc64668cf4f3dc02ed3e3ccd3d0e2f86ca7c29795a83c7b16e83df83bb7f955",
-      "downloads": 8,
-      "trending": 1
+      "downloads": 9,
+      "trending": 2
     },
     {
       "id": "plate-check-ai",
@@ -2487,8 +2487,8 @@
       ],
       "size": 11177,
       "sha256": "ff2c45fb1f28b8d270782ac0dbc134af14565c45d17b0429ecdf8597b8550c1e",
-      "downloads": 8,
-      "trending": 0
+      "downloads": 9,
+      "trending": 1
     },
     {
       "id": "neon-drift-3d",
@@ -2516,7 +2516,7 @@
       "size": 15682,
       "sha256": "53c87b03a1d99cb1c5b9a84b6bb2b96a6d2a7f3779e24dd075d04543135d6d55",
       "downloads": 12,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "guitar-chords",
@@ -2541,8 +2541,8 @@
       ],
       "size": 12097,
       "sha256": "0c4fc3869954a96cc5fa0f86a953fa49e89854c454f9162fd7fc3a7501045a4e",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "first-aid",
@@ -2727,8 +2727,8 @@
       ],
       "size": 35652,
       "sha256": "cf50e3d473f0210891a8acac688e0dfca5fb9b3f6c574f51360c157708c22d83",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "will-it-rain",
@@ -2837,8 +2837,8 @@
       ],
       "size": 35586,
       "sha256": "4fdd87b5c829801775367384fd34a5eff410e9f6e1c048e05574132de175b995",
-      "downloads": 7,
-      "trending": 0
+      "downloads": 9,
+      "trending": 2
     },
     {
       "id": "water-tracker",
@@ -2947,8 +2947,8 @@
       ],
       "size": 10634,
       "sha256": "e562877b8c9b5209bd27449f26c5e6b6a8dabeba150e47d47758dea4eec28572",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "truth-or-dare",
@@ -3107,8 +3107,8 @@
       ],
       "size": 8874,
       "sha256": "3bf873a35d7b22f91c9a693689ddbe455566110494b375103ce6e05825383174",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "times-tables",
@@ -3133,8 +3133,8 @@
       ],
       "size": 10600,
       "sha256": "1ae125ca256287b3688255352badc68a511313456fcad02a083bb44ac929301d",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "timer-stopwatch",
@@ -3319,8 +3319,8 @@
       ],
       "size": 9168,
       "sha256": "835da07a87e36a065ac00c69679a6dbba4c21e56647f1137a7431205df0c4ef2",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "synth-pad",
@@ -3451,8 +3451,8 @@
       ],
       "size": 10137,
       "sha256": "3ad8f9c09fae64d574ed42f136bc8e9fc18d6dd303eadf314239d6900a54c372",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "dragon-quest-ai",
@@ -4130,8 +4130,8 @@
       ],
       "size": 9327,
       "sha256": "7a747b1f06ed167243ddfe83ef875463971b4464e4fb9fc612caaeb32a92c2f8",
-      "downloads": 5,
-      "trending": 0
+      "downloads": 6,
+      "trending": 1
     },
     {
       "id": "pixel-photo",
@@ -4408,8 +4408,8 @@
       ],
       "size": 6777,
       "sha256": "57168949a21c183895ab4ff1dfd8930a28e71f9b549834625e7a0cc53c5b132b",
-      "downloads": 7,
-      "trending": 0
+      "downloads": 8,
+      "trending": 1
     },
     {
       "id": "net-worth",
@@ -4488,8 +4488,8 @@
       ],
       "size": 13106,
       "sha256": "98624820bc3e899f1031d3f216f4c751ca882d93a741bb184d1e28f9ff69290e",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "minesweeper",
@@ -4566,8 +4566,8 @@
       ],
       "size": 10613,
       "sha256": "2b27bf5f7cd2fefd118058db69e37b0f8515c2962ef810e50f3c11e04cb7d575",
-      "downloads": 7,
-      "trending": 0
+      "downloads": 8,
+      "trending": 1
     },
     {
       "id": "meme-maker",
@@ -4724,8 +4724,8 @@
       ],
       "size": 5866,
       "sha256": "ecedbe79ef1196979347618f786a8ede871de20f32cdd91fb03cf9ff59e6d5c4",
-      "downloads": 3,
-      "trending": 2
+      "downloads": 4,
+      "trending": 3
     },
     {
       "id": "loan-calculator",
@@ -4911,8 +4911,8 @@
       ],
       "size": 10419,
       "sha256": "77afb6a60bd610c1db7d3ec22abd82d359520c76af3b5c9b4528843a46704443",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 2,
+      "trending": 2
     },
     {
       "id": "habit-streaks",
@@ -5149,8 +5149,8 @@
       ],
       "size": 29075,
       "sha256": "c6f7cdc7176cdcb3a6c3c1d5123064095131138eb6e44613848ebc1021b2a2eb",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 3,
+      "trending": 2
     },
     {
       "id": "expenses",
@@ -5229,8 +5229,8 @@
       ],
       "size": 8996,
       "sha256": "34dde9b328c3a1de7f2233374802233e6a3adcd85e321b2881dd5c9274f14362",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "ear-trainer",
@@ -5255,8 +5255,8 @@
       ],
       "size": 9840,
       "sha256": "2feb0d2264053737e2e98e22b4fa9554e468bcafd78e21989521926b23fff930",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "desk-stretches",
@@ -5471,8 +5471,8 @@
       ],
       "size": 13386,
       "sha256": "bd1304af10fbd5aa050dd2ef7fb896f807006757a805e7bbabb18f7bfec9efbf",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "event-countdown",
@@ -5735,8 +5735,8 @@
       ],
       "size": 12704,
       "sha256": "decec9c9fe5df459fecff424309e3b3b439e51113852ebb454bee45db059065a",
-      "downloads": 15,
-      "trending": 0
+      "downloads": 17,
+      "trending": 2
     },
     {
       "id": "break-even",
@@ -5787,8 +5787,8 @@
       ],
       "size": 16183,
       "sha256": "26056a5995f5927daaef0341639d6cfca9f367ce4cdec92157360737f16c8d40",
-      "downloads": 7,
-      "trending": 0
+      "downloads": 8,
+      "trending": 1
     },
     {
       "id": "before-and-after",
@@ -5841,8 +5841,8 @@
       ],
       "size": 7279,
       "sha256": "8856c2e3704fb9d73c507c1bb54616f7c2f7517b96e9163ca3f5ca1022467ba9",
-      "downloads": 10,
-      "trending": 0
+      "downloads": 12,
+      "trending": 2
     },
     {
       "id": "ambient-sounds",
@@ -5895,8 +5895,8 @@
       ],
       "size": 43434,
       "sha256": "bf896f1f3f321123fa24a809bcd3c88327b1df39b196f3bf220c0a647dc1a55f",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "merge-2048",
@@ -6133,8 +6133,8 @@
       ],
       "size": 17868,
       "sha256": "df5c8b94080bdeb74bfc0ed76fd89a76a07f5901479c8c03c522a381e6d244e9",
-      "downloads": 8,
-      "trending": 0
+      "downloads": 9,
+      "trending": 1
     },
     {
       "id": "drummer",
@@ -6159,8 +6159,8 @@
       ],
       "size": 17326,
       "sha256": "802fd6029592e2071c469845ffe4807b78be6cb425ff29f9e3585e92e12c8d0b",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "castle-defense",
