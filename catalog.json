@@ -2596,7 +2596,7 @@
       "size": 24794,
       "sha256": "4c68742efd44c2463e216f8b66c593d98f4cf1df3b0eaf11b30d95bbda95aa92",
       "downloads": 14,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "breathing",
@@ -4725,7 +4725,7 @@
       "size": 5866,
       "sha256": "ecedbe79ef1196979347618f786a8ede871de20f32cdd91fb03cf9ff59e6d5c4",
       "downloads": 4,
-      "trending": 3
+      "trending": 2
     },
     {
       "id": "loan-calculator",
@@ -5710,7 +5710,7 @@
       "size": 5552,
       "sha256": "fccafd8ef148ab2dee559d1fbb59dfaa03f3f464a635c54f887405056c007e4e",
       "downloads": 8,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "brick-breaker",
