@@ -283,7 +283,7 @@
     "driving-mode": {
       "asset": 710090766,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "drummer": {
       "asset": 688546820,
@@ -9409,7 +9409,7 @@
       "drawing-stories": 5,
       "drink-water": 1,
       "drinks": 0,
-      "driving-mode": 0,
+      "driving-mode": 1,
       "drummer": 2,
       "ear-trainer": 1,
       "eisenhower": 1,
