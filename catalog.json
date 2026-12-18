@@ -28,7 +28,7 @@
       "size": 25296,
       "sha256": "b111118cdca61c4fd2f001c22bec276233f1093bf965520b22a802441f684461",
       "downloads": 4,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "synthwave-lights",
@@ -86,7 +86,7 @@
       "size": 24414,
       "sha256": "4a49dfb897273e62b4dd33752cc96c5a0b9eee5faa5ebf1267fd1ef49ecac7b3",
       "downloads": 2,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "night-mode",
@@ -1814,7 +1814,7 @@
       "size": 8804,
       "sha256": "1c2ca09d5f966db98d45b7cda7ce7d9ac29e7dc5dc5f6ba840f3d4233548f01d",
       "downloads": 16,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "fuel-cost",
@@ -2433,7 +2433,7 @@
       "size": 12191,
       "sha256": "ebc64668cf4f3dc02ed3e3ccd3d0e2f86ca7c29795a83c7b16e83df83bb7f955",
       "downloads": 9,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "plate-check-ai",
@@ -3082,7 +3082,7 @@
       "size": 5665,
       "sha256": "34bbda2a76882b081f51ffacbc34ae2c81ce3519e07a8cd489fe8261b3de13ec",
       "downloads": 6,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "tone-matrix",
@@ -4159,7 +4159,7 @@
       "size": 7733,
       "sha256": "848dbb5c4f43c463f66fa1c64fd3ec349e6c9cfda1890f3afca4cf9b3f93ed64",
       "downloads": 3,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "pitch-writer-ai",
@@ -4725,7 +4725,7 @@
       "size": 5866,
       "sha256": "ecedbe79ef1196979347618f786a8ede871de20f32cdd91fb03cf9ff59e6d5c4",
       "downloads": 4,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "loan-calculator",
@@ -5868,7 +5868,7 @@
       "size": 10406,
       "sha256": "c11939eb7dcb61b6069268a85cac6051410e22abadf3ba9ccfda8213f5ac8e42",
       "downloads": 5,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "air-quality",
