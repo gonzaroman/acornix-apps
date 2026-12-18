@@ -733,7 +733,7 @@
     "pixel-city": {
       "asset": 688547017,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "pixel-photo": {
       "asset": 690386656,
@@ -9499,7 +9499,7 @@
       "pill-tracker": 1,
       "pitch-writer-ai": 1,
       "pixel-art": 2,
-      "pixel-city": 1,
+      "pixel-city": 2,
       "pixel-photo": 3,
       "pizza-dough": 0,
       "plant-care": 0,
