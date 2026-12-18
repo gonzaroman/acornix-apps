@@ -618,7 +618,7 @@
     "neon-snake": {
       "asset": 688998655,
       "base": 0,
-      "count": 8
+      "count": 10
     },
     "net-worth": {
       "asset": 689202407,
@@ -9476,7 +9476,7 @@
       "neon-drift-3d": 12,
       "neon-drone-race": 6,
       "neon-kaleidoscope": 6,
-      "neon-snake": 8,
+      "neon-snake": 10,
       "net-worth": 1,
       "night-mode": 6,
       "noise-meter": 8,
