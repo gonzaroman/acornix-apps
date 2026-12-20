@@ -3,7 +3,7 @@
     "abc-animals": {
       "asset": 691575676,
       "base": 1,
-      "count": 0
+      "count": 1
     },
     "affirmations": {
       "asset": 690544127,
@@ -23,7 +23,7 @@
     "ar-space": {
       "asset": 690496690,
       "base": 0,
-      "count": 7
+      "count": 9
     },
     "avatar-maker": {
       "asset": 690472594,
@@ -98,7 +98,7 @@
     "bubble-level": {
       "asset": 689141729,
       "base": 0,
-      "count": 8
+      "count": 9
     },
     "bubble-pop": {
       "asset": 691576072,
@@ -598,7 +598,7 @@
     "music-mode": {
       "asset": 710090925,
       "base": 0,
-      "count": 5
+      "count": 6
     },
     "neon-drift-3d": {
       "asset": 689103848,
@@ -608,7 +608,7 @@
     "neon-drone-race": {
       "asset": 688546887,
       "base": 0,
-      "count": 6
+      "count": 7
     },
     "neon-kaleidoscope": {
       "asset": 688546915,
@@ -878,7 +878,7 @@
     "sky-hopper": {
       "asset": 688998851,
       "base": 0,
-      "count": 10
+      "count": 11
     },
     "sleep-log": {
       "asset": 689415482,
@@ -903,7 +903,7 @@
     "solar-system": {
       "asset": 689343994,
       "base": 0,
-      "count": 9
+      "count": 10
     },
     "solitaire": {
       "asset": 688999041,
@@ -918,7 +918,7 @@
     "spelling-bee": {
       "asset": 689344039,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "spirograph": {
       "asset": 690472379,
@@ -938,7 +938,7 @@
     "star-defender": {
       "asset": 688999087,
       "base": 0,
-      "count": 8
+      "count": 9
     },
     "star-finder-ar": {
       "asset": 690496600,
@@ -9353,11 +9353,11 @@
       "would-you-rather": 2
     },
     "2026-12-20": {
-      "abc-animals": 1,
+      "abc-animals": 2,
       "affirmations": 1,
       "air-quality": 3,
       "ambient-sounds": 5,
-      "ar-space": 7,
+      "ar-space": 9,
       "avatar-maker": 3,
       "baby-piano": 1,
       "battery-check": 1,
@@ -9372,7 +9372,7 @@
       "break-even": 1,
       "breathing": 1,
       "brick-breaker": 17,
-      "bubble-level": 8,
+      "bubble-level": 9,
       "bubble-pop": 1,
       "bucket-list": 0,
       "business-card": 3,
@@ -9472,9 +9472,9 @@
       "minesweeper": 2,
       "mood-journal": 1,
       "morse-code": 2,
-      "music-mode": 5,
+      "music-mode": 6,
       "neon-drift-3d": 12,
-      "neon-drone-race": 6,
+      "neon-drone-race": 7,
       "neon-kaleidoscope": 6,
       "neon-snake": 10,
       "net-worth": 1,
@@ -9528,19 +9528,19 @@
       "should-i-buy-it": 2,
       "size-converter": 0,
       "sketchbook": 0,
-      "sky-hopper": 10,
+      "sky-hopper": 11,
       "sleep-log": 0,
       "slide-puzzle": 0,
       "snap-ideas-ai": 6,
       "snap-translate-ai": 1,
-      "solar-system": 9,
+      "solar-system": 10,
       "solitaire": 1,
       "sos-location": 2,
-      "spelling-bee": 0,
+      "spelling-bee": 1,
       "spirograph": 2,
       "split-bill": 1,
       "stack-tower-3d": 5,
-      "star-defender": 8,
+      "star-defender": 9,
       "star-finder-ar": 6,
       "stock-counter": 1,
       "stop-motion": 2,
