@@ -115,7 +115,7 @@
       "size": 24275,
       "sha256": "6f5a8c504ec1d38a79922c21c8486888d27dcdb76efa8905cf4cc352db849d82",
       "downloads": 6,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "live-markets",
@@ -894,8 +894,8 @@
       ],
       "size": 6234,
       "sha256": "5f69e5ac333b5d0e573df110a6ebfb37ecc675994f8d3c88f469f7bcbc9bfa0c",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "slide-puzzle",
@@ -2515,8 +2515,8 @@
       ],
       "size": 15682,
       "sha256": "53c87b03a1d99cb1c5b9a84b6bb2b96a6d2a7f3779e24dd075d04543135d6d55",
-      "downloads": 12,
-      "trending": 0
+      "downloads": 13,
+      "trending": 1
     },
     {
       "id": "guitar-chords",
@@ -5787,8 +5787,8 @@
       ],
       "size": 16183,
       "sha256": "26056a5995f5927daaef0341639d6cfca9f367ce4cdec92157360737f16c8d40",
-      "downloads": 8,
-      "trending": 1
+      "downloads": 9,
+      "trending": 2
     },
     {
       "id": "before-and-after",
