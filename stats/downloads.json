@@ -98,7 +98,7 @@
     "bubble-level": {
       "asset": 689141729,
       "base": 0,
-      "count": 9
+      "count": 10
     },
     "bubble-pop": {
       "asset": 691576072,
@@ -733,7 +733,7 @@
     "pixel-city": {
       "asset": 688547017,
       "base": 0,
-      "count": 2
+      "count": 5
     },
     "pixel-photo": {
       "asset": 690386656,
@@ -943,7 +943,7 @@
     "star-finder-ar": {
       "asset": 690496600,
       "base": 0,
-      "count": 6
+      "count": 8
     },
     "stock-counter": {
       "asset": 689236298,
@@ -9372,7 +9372,7 @@
       "break-even": 1,
       "breathing": 1,
       "brick-breaker": 17,
-      "bubble-level": 9,
+      "bubble-level": 10,
       "bubble-pop": 1,
       "bucket-list": 0,
       "business-card": 3,
@@ -9499,7 +9499,7 @@
       "pill-tracker": 1,
       "pitch-writer-ai": 1,
       "pixel-art": 2,
-      "pixel-city": 2,
+      "pixel-city": 5,
       "pixel-photo": 3,
       "pizza-dough": 0,
       "plant-care": 0,
@@ -9541,7 +9541,7 @@
       "split-bill": 1,
       "stack-tower-3d": 5,
       "star-defender": 9,
-      "star-finder-ar": 6,
+      "star-finder-ar": 8,
       "stock-counter": 1,
       "stop-motion": 2,
       "subscriptions": 2,
