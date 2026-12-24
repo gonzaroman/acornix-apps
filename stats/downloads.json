@@ -373,7 +373,7 @@
     "generative-art": {
       "asset": 690472696,
       "base": 0,
-      "count": 16
+      "count": 17
     },
     "gift-ideas": {
       "asset": 690544318,
@@ -9427,7 +9427,7 @@
       "fridge-chef": 1,
       "fruit-slice": 0,
       "fuel-cost": 0,
-      "generative-art": 16,
+      "generative-art": 17,
       "gift-ideas": 0,
       "goals": 2,
       "golf-scorecard": 0,
