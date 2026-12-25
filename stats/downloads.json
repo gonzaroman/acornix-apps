@@ -3,7 +3,7 @@
     "abc-animals": {
       "asset": 691575676,
       "base": 1,
-      "count": 1
+      "count": 2
     },
     "affirmations": {
       "asset": 690544127,
@@ -143,7 +143,7 @@
     "castle-siege-3d": {
       "asset": 689103921,
       "base": 0,
-      "count": 14
+      "count": 15
     },
     "charades": {
       "asset": 689038539,
@@ -618,7 +618,7 @@
     "neon-snake": {
       "asset": 688998655,
       "base": 0,
-      "count": 11
+      "count": 12
     },
     "net-worth": {
       "asset": 689202407,
@@ -878,7 +878,7 @@
     "sky-hopper": {
       "asset": 688998851,
       "base": 0,
-      "count": 11
+      "count": 12
     },
     "sleep-log": {
       "asset": 689415482,
@@ -943,7 +943,7 @@
     "star-finder-ar": {
       "asset": 690496600,
       "base": 0,
-      "count": 8
+      "count": 9
     },
     "stock-counter": {
       "asset": 689236298,
@@ -9353,7 +9353,7 @@
       "would-you-rather": 2
     },
     "2026-12-25": {
-      "abc-animals": 2,
+      "abc-animals": 3,
       "affirmations": 1,
       "air-quality": 3,
       "ambient-sounds": 5,
@@ -9381,7 +9381,7 @@
       "caption-writer": 0,
       "car-mode": 1,
       "castle-defense": 3,
-      "castle-siege-3d": 14,
+      "castle-siege-3d": 15,
       "charades": 3,
       "chore-wheel": 2,
       "cinema-mode": 2,
@@ -9476,7 +9476,7 @@
       "neon-drift-3d": 13,
       "neon-drone-race": 7,
       "neon-kaleidoscope": 6,
-      "neon-snake": 11,
+      "neon-snake": 12,
       "net-worth": 1,
       "night-mode": 6,
       "noise-meter": 9,
@@ -9528,7 +9528,7 @@
       "should-i-buy-it": 2,
       "size-converter": 0,
       "sketchbook": 0,
-      "sky-hopper": 11,
+      "sky-hopper": 12,
       "sleep-log": 0,
       "slide-puzzle": 0,
       "snap-ideas-ai": 6,
@@ -9541,7 +9541,7 @@
       "split-bill": 1,
       "stack-tower-3d": 5,
       "star-defender": 9,
-      "star-finder-ar": 8,
+      "star-finder-ar": 9,
       "stock-counter": 1,
       "stop-motion": 2,
       "subscriptions": 2,
