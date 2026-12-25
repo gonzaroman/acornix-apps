@@ -93,7 +93,7 @@
     "brick-breaker": {
       "asset": 688998917,
       "base": 0,
-      "count": 17
+      "count": 18
     },
     "bubble-level": {
       "asset": 689141729,
@@ -178,7 +178,7 @@
     "coloring-book": {
       "asset": 691575838,
       "base": 0,
-      "count": 2
+      "count": 3
     },
     "compare-cities": {
       "asset": 689409627,
@@ -363,7 +363,7 @@
     "fruit-slice": {
       "asset": 708981111,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "fuel-cost": {
       "asset": 691332266,
@@ -618,7 +618,7 @@
     "neon-snake": {
       "asset": 688998655,
       "base": 0,
-      "count": 10
+      "count": 11
     },
     "net-worth": {
       "asset": 689202407,
@@ -633,7 +633,7 @@
     "noise-meter": {
       "asset": 689141839,
       "base": 0,
-      "count": 8
+      "count": 9
     },
     "notes": {
       "asset": 688546959,
@@ -803,7 +803,7 @@
     "reef-aquarium": {
       "asset": 688547079,
       "base": 0,
-      "count": 11
+      "count": 13
     },
     "returns-tracker": {
       "asset": 691576783,
@@ -9371,7 +9371,7 @@
       "bowling": 6,
       "break-even": 1,
       "breathing": 1,
-      "brick-breaker": 17,
+      "brick-breaker": 18,
       "bubble-level": 10,
       "bubble-pop": 1,
       "bucket-list": 0,
@@ -9388,7 +9388,7 @@
       "coffee-ratio": 0,
       "collage": 0,
       "color-dash": 1,
-      "coloring-book": 2,
+      "coloring-book": 3,
       "compare-cities": 0,
       "compound-interest": 1,
       "contrast-checker": 0,
@@ -9425,7 +9425,7 @@
       "fortune-cookie": 1,
       "freelance-rate": 1,
       "fridge-chef": 1,
-      "fruit-slice": 0,
+      "fruit-slice": 1,
       "fuel-cost": 0,
       "generative-art": 17,
       "gift-ideas": 0,
@@ -9476,10 +9476,10 @@
       "neon-drift-3d": 13,
       "neon-drone-race": 7,
       "neon-kaleidoscope": 6,
-      "neon-snake": 10,
+      "neon-snake": 11,
       "net-worth": 1,
       "night-mode": 6,
-      "noise-meter": 8,
+      "noise-meter": 9,
       "notes": 6,
       "number-bases": 0,
       "outfit-advisor": 1,
@@ -9513,7 +9513,7 @@
       "random-picker": 2,
       "receipt-scanner-ai": 4,
       "recipe-box": 1,
-      "reef-aquarium": 11,
+      "reef-aquarium": 13,
       "returns-tracker": 0,
       "road-trip-games": 0,
       "roman-numerals": 0,
