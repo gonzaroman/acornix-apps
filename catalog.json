@@ -288,8 +288,8 @@
       ],
       "size": 24323,
       "sha256": "080428f30dece3f971622dbec2cd4591b4ca204ff6ee38d02012a0562868384a",
-      "downloads": 6,
-      "trending": 1
+      "downloads": 7,
+      "trending": 2
     },
     {
       "id": "merge-drop",
@@ -456,8 +456,8 @@
       ],
       "size": 24559,
       "sha256": "7c663e8253ef99fc027f104cdc5ced70ff8f170e7350f08aea610753e8a89a36",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "good-morning",
@@ -708,8 +708,8 @@
       ],
       "size": 21038,
       "sha256": "4891097900b0776e5d9678f867d036ceada067409b68ce79b41144cc6eb6b7b6",
-      "downloads": 9,
-      "trending": 2
+      "downloads": 10,
+      "trending": 3
     },
     {
       "id": "wish-list",
@@ -1406,8 +1406,8 @@
       ],
       "size": 12830,
       "sha256": "813038f9fac40e7502b9000e852942681aae269b3098df7c91fb488aa73e1284",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "outfit-advisor",
@@ -1546,8 +1546,8 @@
       ],
       "size": 13137,
       "sha256": "18c7639096350f4a33fb8a00dec6488908122c639a3b86d10dba496d81181cda",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "label-reader",
@@ -1813,8 +1813,8 @@
       ],
       "size": 8804,
       "sha256": "1c2ca09d5f966db98d45b7cda7ce7d9ac29e7dc5dc5f6ba840f3d4233548f01d",
-      "downloads": 17,
-      "trending": 1
+      "downloads": 18,
+      "trending": 2
     },
     {
       "id": "fuel-cost",
@@ -1923,8 +1923,8 @@
       ],
       "size": 28820,
       "sha256": "ac6a0688eef11297ca77289df45515e07f4994aa92468060a07e117ec93b2594",
-      "downloads": 5,
-      "trending": 0
+      "downloads": 6,
+      "trending": 1
     },
     {
       "id": "discount-calculator",
@@ -2131,8 +2131,8 @@
       ],
       "size": 11489,
       "sha256": "ed72c3391288435b89acb2ff62f8cfeb4a09a090547278aa80416c06a80751ee",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "bubble-pop",
@@ -2239,8 +2239,8 @@
       ],
       "size": 22412,
       "sha256": "7aaca2111c57e952cbc2b09fca4bd3c3043d3b67220de6e13a2b69646a2b4231",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "avatar-maker",
@@ -2265,8 +2265,8 @@
       ],
       "size": 12812,
       "sha256": "4b5fac47d671d6384f45ab54d7ad152b32c1fcaad5c783b7c176ba4751ce3bcb",
-      "downloads": 3,
-      "trending": 0
+      "downloads": 4,
+      "trending": 1
     },
     {
       "id": "affirmations",
@@ -2293,8 +2293,8 @@
       ],
       "size": 10501,
       "sha256": "24a3d46d8119493688332709bf1fa38eb644e9cbac16fc1a5250ce9ecbc67f16",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "abc-animals",
@@ -2319,8 +2319,8 @@
       ],
       "size": 30059,
       "sha256": "b348183cfa7dae4671b4c3d8dd770755198800c043c97fcf779919459952a108",
-      "downloads": 3,
-      "trending": 2
+      "downloads": 4,
+      "trending": 3
     },
     {
       "id": "what-is-this-ai",
@@ -3507,8 +3507,8 @@
       ],
       "size": 9256,
       "sha256": "f55f52bb2dc37ee8639f61cfe2baa012d0f21a5c5290b6602f414240275373a6",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "stock-counter",
@@ -3641,8 +3641,8 @@
       ],
       "size": 11171,
       "sha256": "14b6811f227268e96b2bcfb68bcd413ac786488bbc5e3f6a9ddef6c0870be87f",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "solitaire",
@@ -4158,8 +4158,8 @@
       ],
       "size": 7733,
       "sha256": "848dbb5c4f43c463f66fa1c64fd3ec349e6c9cfda1890f3afca4cf9b3f93ed64",
-      "downloads": 3,
-      "trending": 0
+      "downloads": 4,
+      "trending": 1
     },
     {
       "id": "pitch-writer-ai",
@@ -4271,8 +4271,8 @@
       ],
       "size": 9532,
       "sha256": "c9d67c916dd67d1f2e380f1da4dfff0558d328ee35e5a296d028da4ed356b8e7",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 2,
+      "trending": 2
     },
     {
       "id": "photo-coach",
@@ -4300,8 +4300,8 @@
       ],
       "size": 9270,
       "sha256": "10851f5f426f495d5d64226789a8e3b54b04af9939bc974a838a6ec833eab557",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 3,
+      "trending": 2
     },
     {
       "id": "photo-booth",
@@ -4328,8 +4328,8 @@
       ],
       "size": 8426,
       "sha256": "9c15fcfb660edd264d6160342a2f266cae4ca980cfab2ce53e9322da86e610c0",
-      "downloads": 4,
-      "trending": 0
+      "downloads": 6,
+      "trending": 2
     },
     {
       "id": "pace-calculator",
@@ -4854,8 +4854,8 @@
       ],
       "size": 11715,
       "sha256": "835394dc76dcaf5f2fccbf307dcf5e6ad2c024dabaf4739bdb1321f87cad4d00",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "hoop-shot-3d",
@@ -5041,8 +5041,8 @@
       ],
       "size": 6919,
       "sha256": "d7134e6dbd4c9d1c89d514dea402698be5035e91c479398b87e7e8e6d10e5a01",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "fortune-cookie",
@@ -5121,8 +5121,8 @@
       ],
       "size": 11639,
       "sha256": "00ddf3ebdeaa0f2144c7cebd3f081a4c7d3e9a8c6ef566237d87cf712a8e584c",
-      "downloads": 1,
-      "trending": 0
+      "downloads": 2,
+      "trending": 1
     },
     {
       "id": "feels-like",
@@ -5787,8 +5787,8 @@
       ],
       "size": 16183,
       "sha256": "26056a5995f5927daaef0341639d6cfca9f367ce4cdec92157360737f16c8d40",
-      "downloads": 9,
-      "trending": 1
+      "downloads": 10,
+      "trending": 2
     },
     {
       "id": "before-and-after",
@@ -5813,8 +5813,8 @@
       ],
       "size": 8246,
       "sha256": "e43ad5f0313039e2ff245886948fc9f745defdaccda3fcae9068d5899ff630cb",
-      "downloads": 0,
-      "trending": 0
+      "downloads": 1,
+      "trending": 1
     },
     {
       "id": "battery-info",
@@ -5895,8 +5895,8 @@
       ],
       "size": 43434,
       "sha256": "bf896f1f3f321123fa24a809bcd3c88327b1df39b196f3bf220c0a647dc1a55f",
-      "downloads": 3,
-      "trending": 0
+      "downloads": 4,
+      "trending": 1
     },
     {
       "id": "merge-2048",

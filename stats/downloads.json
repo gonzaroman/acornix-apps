@@ -3,17 +3,17 @@
     "abc-animals": {
       "asset": 691575676,
       "base": 1,
-      "count": 2
+      "count": 3
     },
     "affirmations": {
       "asset": 690544127,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "air-quality": {
       "asset": 689382020,
       "base": 0,
-      "count": 3
+      "count": 4
     },
     "ambient-sounds": {
       "asset": 689917783,
@@ -23,22 +23,22 @@
     "ar-space": {
       "asset": 690496690,
       "base": 0,
-      "count": 9
+      "count": 10
     },
     "avatar-maker": {
       "asset": 690472594,
       "base": 0,
-      "count": 3
+      "count": 4
     },
     "baby-piano": {
       "asset": 691575995,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "battery-check": {
       "asset": 710090589,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "battery-info": {
       "asset": 689141947,
@@ -58,7 +58,7 @@
     "before-and-after": {
       "asset": 690386276,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "birthdays": {
       "asset": 690544217,
@@ -68,7 +68,7 @@
     "block-drop": {
       "asset": 689038867,
       "base": 1,
-      "count": 8
+      "count": 9
     },
     "bmi": {
       "asset": 688546680,
@@ -108,7 +108,7 @@
     "bucket-list": {
       "asset": 690544371,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "business-card": {
       "asset": 690386334,
@@ -268,7 +268,7 @@
     "drawing-stories": {
       "asset": 691575896,
       "base": 0,
-      "count": 5
+      "count": 6
     },
     "drink-water": {
       "asset": 710090715,
@@ -338,7 +338,7 @@
     "flashcards": {
       "asset": 689343755,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "focus-timer": {
       "asset": 689166657,
@@ -353,7 +353,7 @@
     "freelance-rate": {
       "asset": 689236362,
       "base": 0,
-      "count": 1
+      "count": 2
     },
     "fridge-chef": {
       "asset": 690594569,
@@ -373,7 +373,7 @@
     "generative-art": {
       "asset": 690472696,
       "base": 0,
-      "count": 17
+      "count": 18
     },
     "gift-ideas": {
       "asset": 690544318,
@@ -443,7 +443,7 @@
     "invoice-maker": {
       "asset": 689236040,
       "base": 0,
-      "count": 2
+      "count": 3
     },
     "itinerary": {
       "asset": 691332083,
@@ -513,12 +513,12 @@
     "logo-maker": {
       "asset": 690472452,
       "base": 0,
-      "count": 2
+      "count": 3
     },
     "lyrics-writer-ai": {
       "asset": 689917662,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "magic-8-ball": {
       "asset": 689038773,
@@ -598,7 +598,7 @@
     "music-mode": {
       "asset": 710090925,
       "base": 0,
-      "count": 6
+      "count": 7
     },
     "neon-drift-3d": {
       "asset": 689103848,
@@ -658,7 +658,7 @@
     "packing-list": {
       "asset": 691331890,
       "base": 0,
-      "count": 0
+      "count": 1
     },
     "palette-generator": {
       "asset": 690472132,
@@ -688,17 +688,17 @@
     "photo-booth": {
       "asset": 690386565,
       "base": 0,
-      "count": 4
+      "count": 6
     },
     "photo-coach": {
       "asset": 690284919,
       "base": 0,
-      "count": 1
+      "count": 3
     },
     "photo-filters": {
       "asset": 690386521,
       "base": 0,
-      "count": 0
+      "count": 2
     },
     "photo-palette": {
       "asset": 690386615,
@@ -738,7 +738,7 @@
     "pixel-photo": {
       "asset": 690386656,
       "base": 0,
-      "count": 3
+      "count": 4
     },
     "pizza-dough": {
       "asset": 690594520,
@@ -953,7 +953,7 @@
     "stop-motion": {
       "asset": 690386725,
       "base": 0,
-      "count": 2
+      "count": 3
     },
     "subscriptions": {
       "asset": 689202312,
@@ -9353,20 +9353,20 @@
       "would-you-rather": 2
     },
     "2026-12-26": {
-      "abc-animals": 3,
-      "affirmations": 1,
-      "air-quality": 3,
+      "abc-animals": 4,
+      "affirmations": 2,
+      "air-quality": 4,
       "ambient-sounds": 5,
-      "ar-space": 9,
-      "avatar-maker": 3,
-      "baby-piano": 1,
-      "battery-check": 1,
+      "ar-space": 10,
+      "avatar-maker": 4,
+      "baby-piano": 2,
+      "battery-check": 2,
       "battery-info": 12,
       "bedtime-mode": 1,
       "bedtime-stories": 0,
-      "before-and-after": 0,
+      "before-and-after": 1,
       "birthdays": 0,
-      "block-drop": 9,
+      "block-drop": 10,
       "bmi": 4,
       "bowling": 6,
       "break-even": 1,
@@ -9374,7 +9374,7 @@
       "brick-breaker": 18,
       "bubble-level": 10,
       "bubble-pop": 1,
-      "bucket-list": 0,
+      "bucket-list": 1,
       "business-card": 3,
       "calculator": 2,
       "capitals-quiz": 0,
@@ -9406,7 +9406,7 @@
       "desk-stretches": 0,
       "discount-calculator": 1,
       "dragon-quest-ai": 2,
-      "drawing-stories": 5,
+      "drawing-stories": 6,
       "drink-water": 1,
       "drinks": 0,
       "driving-mode": 1,
@@ -9420,14 +9420,14 @@
       "feels-like": 3,
       "first-aid": 1,
       "flag-quiz": 0,
-      "flashcards": 1,
+      "flashcards": 2,
       "focus-timer": 2,
       "fortune-cookie": 1,
-      "freelance-rate": 1,
+      "freelance-rate": 2,
       "fridge-chef": 1,
       "fruit-slice": 1,
       "fuel-cost": 0,
-      "generative-art": 17,
+      "generative-art": 18,
       "gift-ideas": 0,
       "goals": 2,
       "golf-scorecard": 0,
@@ -9441,7 +9441,7 @@
       "homework-helper-ai": 2,
       "hoop-shot-3d": 14,
       "im-home": 0,
-      "invoice-maker": 2,
+      "invoice-maker": 3,
       "itinerary": 0,
       "kalimba": 3,
       "kanban": 1,
@@ -9455,8 +9455,8 @@
       "listing-writer-ai": 2,
       "live-markets": 1,
       "loan-calculator": 1,
-      "logo-maker": 2,
-      "lyrics-writer-ai": 0,
+      "logo-maker": 3,
+      "lyrics-writer-ai": 1,
       "magic-8-ball": 4,
       "magnifier": 1,
       "margin-markup": 1,
@@ -9472,7 +9472,7 @@
       "minesweeper": 2,
       "mood-journal": 1,
       "morse-code": 2,
-      "music-mode": 6,
+      "music-mode": 7,
       "neon-drift-3d": 13,
       "neon-drone-race": 7,
       "neon-kaleidoscope": 6,
@@ -9484,15 +9484,15 @@
       "number-bases": 0,
       "outfit-advisor": 1,
       "pace-calculator": 0,
-      "packing-list": 0,
+      "packing-list": 1,
       "palette-generator": 0,
       "pantry": 0,
       "pattern-maker": 0,
       "perfect-egg": 0,
       "periodic-table": 9,
-      "photo-booth": 4,
-      "photo-coach": 1,
-      "photo-filters": 0,
+      "photo-booth": 6,
+      "photo-coach": 3,
+      "photo-filters": 2,
       "photo-palette": 0,
       "phrasebook": 0,
       "piano": 9,
@@ -9500,7 +9500,7 @@
       "pitch-writer-ai": 1,
       "pixel-art": 2,
       "pixel-city": 5,
-      "pixel-photo": 3,
+      "pixel-photo": 4,
       "pizza-dough": 0,
       "plant-care": 0,
       "plate-check-ai": 1,
@@ -9543,7 +9543,7 @@
       "star-defender": 9,
       "star-finder-ar": 9,
       "stock-counter": 1,
-      "stop-motion": 2,
+      "stop-motion": 3,
       "subscriptions": 2,
       "sudoku": 2,
       "sun-and-moon": 2,
