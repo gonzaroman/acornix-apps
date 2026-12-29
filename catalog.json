@@ -708,8 +708,8 @@
       ],
       "size": 21038,
       "sha256": "4891097900b0776e5d9678f867d036ceada067409b68ce79b41144cc6eb6b7b6",
-      "downloads": 10,
-      "trending": 1
+      "downloads": 11,
+      "trending": 2
     },
     {
       "id": "wish-list",
@@ -895,7 +895,7 @@
       "size": 6234,
       "sha256": "5f69e5ac333b5d0e573df110a6ebfb37ecc675994f8d3c88f469f7bcbc9bfa0c",
       "downloads": 3,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "slide-puzzle",
@@ -2516,7 +2516,7 @@
       "size": 15682,
       "sha256": "53c87b03a1d99cb1c5b9a84b6bb2b96a6d2a7f3779e24dd075d04543135d6d55",
       "downloads": 13,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "guitar-chords",
@@ -3778,8 +3778,8 @@
       ],
       "size": 8959,
       "sha256": "a0a161484aa906ec4edce9511100c63bb957801562c363418ca73ef206fe0e94",
-      "downloads": 2,
-      "trending": 0
+      "downloads": 3,
+      "trending": 1
     },
     {
       "id": "scoreboard",
@@ -5788,7 +5788,7 @@
       "size": 16183,
       "sha256": "26056a5995f5927daaef0341639d6cfca9f367ce4cdec92157360737f16c8d40",
       "downloads": 10,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "before-and-after",
