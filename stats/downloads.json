@@ -143,7 +143,7 @@
     "castle-siege-3d": {
       "asset": 689103921,
       "base": 0,
-      "count": 15
+      "count": 16
     },
     "charades": {
       "asset": 689038539,
@@ -373,7 +373,7 @@
     "generative-art": {
       "asset": 690472696,
       "base": 0,
-      "count": 18
+      "count": 20
     },
     "gift-ideas": {
       "asset": 690544318,
@@ -9381,7 +9381,7 @@
       "caption-writer": 0,
       "car-mode": 1,
       "castle-defense": 3,
-      "castle-siege-3d": 15,
+      "castle-siege-3d": 16,
       "charades": 3,
       "chore-wheel": 2,
       "cinema-mode": 2,
@@ -9427,7 +9427,7 @@
       "fridge-chef": 1,
       "fruit-slice": 1,
       "fuel-cost": 0,
-      "generative-art": 18,
+      "generative-art": 20,
       "gift-ideas": 0,
       "goals": 2,
       "golf-scorecard": 0,
