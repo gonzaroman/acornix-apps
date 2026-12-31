@@ -903,7 +903,7 @@
     "solar-system": {
       "asset": 689343994,
       "base": 0,
-      "count": 10
+      "count": 11
     },
     "solitaire": {
       "asset": 688999041,
@@ -9533,7 +9533,7 @@
       "slide-puzzle": 0,
       "snap-ideas-ai": 6,
       "snap-translate-ai": 1,
-      "solar-system": 10,
+      "solar-system": 11,
       "solitaire": 1,
       "sos-location": 2,
       "spelling-bee": 1,
