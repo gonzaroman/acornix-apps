@@ -512,7 +512,7 @@
       "size": 45874,
       "sha256": "825e2f6458436857ffefa4df6f5b40fb5a020740b05eaf84cfbb7d41c3fcc6bd",
       "downloads": 1,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "drink-water",
@@ -680,7 +680,7 @@
       "size": 33158,
       "sha256": "4225444e00dc63d229daa645b655cde7abf829b8bacbfd94ec259596441d06cc",
       "downloads": 9,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "ar-space",
@@ -2054,7 +2054,7 @@
       "size": 24429,
       "sha256": "1a0604865ef658a2bf0834556ed13666e781ef9764a501c42767cc362ec93cfb",
       "downloads": 3,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "coffee-ratio",
@@ -2320,7 +2320,7 @@
       "size": 30059,
       "sha256": "b348183cfa7dae4671b4c3d8dd770755198800c043c97fcf779919459952a108",
       "downloads": 4,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "what-is-this-ai",
@@ -2432,8 +2432,8 @@
       ],
       "size": 12191,
       "sha256": "ebc64668cf4f3dc02ed3e3ccd3d0e2f86ca7c29795a83c7b16e83df83bb7f955",
-      "downloads": 11,
-      "trending": 1
+      "downloads": 12,
+      "trending": 2
     },
     {
       "id": "plate-check-ai",
@@ -2596,7 +2596,7 @@
       "size": 24794,
       "sha256": "4c68742efd44c2463e216f8b66c593d98f4cf1df3b0eaf11b30d95bbda95aa92",
       "downloads": 16,
-      "trending": 2
+      "trending": 1
     },
     {
       "id": "breathing",
@@ -3750,7 +3750,7 @@
       "size": 10371,
       "sha256": "cfbfaae621006353a60fb00eed708ae250cf88ca5679469ea189e8cadd05b614",
       "downloads": 12,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "listing-writer-ai",
@@ -4409,7 +4409,7 @@
       "size": 6777,
       "sha256": "57168949a21c183895ab4ff1dfd8930a28e71f9b549834625e7a0cc53c5b132b",
       "downloads": 9,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "net-worth",
@@ -4461,7 +4461,7 @@
       "size": 13125,
       "sha256": "054196f4842d27207bb3f854fe1849435bc80c37f5e5493fe8de9aeb4cb769e6",
       "downloads": 12,
-      "trending": 2
+      "trending": 0
     },
     {
       "id": "morse-code",
@@ -5736,7 +5736,7 @@
       "size": 12704,
       "sha256": "decec9c9fe5df459fecff424309e3b3b439e51113852ebb454bee45db059065a",
       "downloads": 18,
-      "trending": 1
+      "trending": 0
     },
     {
       "id": "break-even",
@@ -5978,7 +5978,7 @@
       "size": 39085,
       "sha256": "0937f19cd4edf57ea23c70a0782ec698cccf3fcb8d13b4881463ec6b48ebe040",
       "downloads": 13,
-      "trending": 2
+      "trending": 0
     },
     {
       "id": "pocket-coach",
